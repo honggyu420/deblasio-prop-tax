@@ -9,7 +9,7 @@ import AggregateReport from "./components/aggregate_report";
 import load from "./assets/loading.gif";
 import Result from "./components/result";
 
-import "fullpage.js/vendors/scrolloverflow"; // Optional. When using scrollOverflow:true
+import "fullpage.js/dist/fullpage.css";
 import ReactFullpage from "@fullpage/react-fullpage";
 
 const example_data = require("./data/property_example")

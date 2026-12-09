@@ -3,30 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@fullpage/react-fullpage": "^0.1.17",
-    "@testing-library/jest-dom": "^4.2.4",
-    "@testing-library/react": "^9.3.2",
-    "@testing-library/user-event": "^7.1.2",
-    "@vx/group": "0.0.197",
-    "@vx/mock-data": "0.0.197",
-    "@vx/scale": "0.0.197",
-    "@vx/shape": "0.0.197",
-    "chart.js": "^2.9.3",
-    "fullpage.js": "^3.0.8",
+    "@fullpage/react-fullpage": "^0.1.49",
+    "chart.js": "^2.9.4",
+    "fullpage.js": "^4.0.41",
     "react": "^16.13.1",
     "react-bootstrap": "^1.0.1",
     "react-chartjs-2": "^2.9.0",
-    "react-dom": "^16.13.1",
-    "react-scripts": "3.4.1"
+    "react-dom": "^16.13.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
+    "start": "rsbuild dev",
+    "build": "rsbuild build",
+    "test": "rstest"
   },
   "browserslist": {
     "production": [
@@ -39,5 +27,12 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^2.3.9",
+    "@rsbuild/plugin-react": "^2.1.1",
+    "@rstest/core": "^0.12.6",
+    "@testing-library/react": "^12.1.5",
+    "jsdom": "^26.1.0"
   }
 }

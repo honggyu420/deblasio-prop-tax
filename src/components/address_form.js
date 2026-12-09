@@ -1,6 +1,7 @@
 import React, { Component } from "react";
 import "../App.css";
-const { REACT_APP_GEOCLIENT_APP_ID, REACT_APP_GEOCLIENT_APP_KEY } = process.env;
+const REACT_APP_GEOCLIENT_APP_ID = process.env.REACT_APP_GEOCLIENT_APP_ID;
+const REACT_APP_GEOCLIENT_APP_KEY = process.env.REACT_APP_GEOCLIENT_APP_KEY;
 
 var geoclient_url = `https://api.cityofnewyork.us/geoclient/v1/search.json?app_id=${REACT_APP_GEOCLIENT_APP_ID}&app_key=${REACT_APP_GEOCLIENT_APP_KEY}&input=`;
 var cors_anywhere = "https://cors-anywhere.herokuapp.com/";
